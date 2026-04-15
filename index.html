@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form Validation</title>
+<style>
+.login-container{
+margin: auto;
+background: white;
+padding: 30px;
+width: 280px;
+border: 1px solid #ccc;
+}
+</style>
+</head>
+<body>
+<h2 align="center">Registration Form</h2>
+<div class="login-container">
+<form id="myForm" onsubmit="return validateForm()">
+<label>Name</label><br>
+<input type="text" id="name"><br><br>
+<label>Email</label><br>
+<input type="text" id="email"><br><br>
+<label>Password</label><br>
+<input type="password" id="password"><br><br>
+<label>Confirm Password</label><br>
+<input type="password" id="confirmPassword"><br><br>
+<label>Phone</label><br>
+<input type="text" id="phone"><br><br>
+<label>Gender</label><br>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Others<br><br>
+<input type="checkbox" id="agreeBox"> I agree to Terms & Conditions<br><br>
+<div align="center">
+<button type="submit">Submit</button>
+</div>
+</form>
+<div align="center">
+<p id="error"></p>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
